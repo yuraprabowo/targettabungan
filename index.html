@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalkulator Target Tabungan</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Target Tabungan</h1>
+    <p class="subtitle">Hitung estimasi waktu menabung secara instan.</p>
+
+    <form id="savings-form" class="card">
+      <label for="goal-name">Nama Target</label>
+      <input id="goal-name" type="text" placeholder="Contoh: Laptop Baru" required />
+
+      <label for="target-amount">Target Dana (Rp)</label>
+      <input id="target-amount" type="number" min="1000" step="1000" placeholder="5000000" required />
+
+      <label for="current-amount">Tabungan Saat Ini (Rp)</label>
+      <input id="current-amount" type="number" min="0" step="1000" value="0" required />
+
+      <label for="daily-saving">Setoran per Hari (Rp)</label>
+      <input id="daily-saving" type="number" min="1000" step="1000" placeholder="50000" required />
+
+      <button type="submit">Hitung Estimasi</button>
+    </form>
+
+    <section id="result" class="card result hidden" aria-live="polite">
+      <h2 id="res-title"></h2>
+      <p id="res-remaining"></p>
+      <p id="res-days"></p>
+      <div class="progress-wrap">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <p id="res-percent" class="percent-label"></p>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
